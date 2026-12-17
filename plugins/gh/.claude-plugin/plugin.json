@@ -1,0 +1,9 @@
+{
+  "name": "gh",
+  "version": "0.1.0",
+  "description": "GitHub workflow skills: issue and milestone management (single and batch), planning, branches, commits, pull requests and releases.",
+  "author": {
+    "name": "Adam Gąsowski",
+    "email": "gander-skills@gander.tools"
+  }
+}

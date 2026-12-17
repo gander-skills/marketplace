@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "gander-skills",
+  "version": "0.1.0",
+  "description": "Claude Code plugins with reusable developer tools.",
+  "owner": {
+    "name": "Adam Gąsowski",
+    "email": "gander-skills@gander.tools"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "gh",
+      "source": "gh",
+      "displayName": "GitHub",
+      "description": "GitHub workflow skills: issue and milestone management (single and batch), planning, branches, commits, pull requests and releases.",
+      "version": "0.1.0",
+      "category": "workflow"
+    },
+    {
+      "name": "loop",
+      "source": "loop",
+      "displayName": "Loop",
+      "description": "Detect-and-fix loops that run without waiting until a clean round: loop:audit (whole repo, via ponytail-audit) and loop:review (the current change, via ponytail-review). Requires the ponytail plugin.",
+      "version": "0.1.0",
+      "category": "workflow"
+    },
+    {
+      "name": "docs",
+      "source": "docs",
+      "displayName": "Docs",
+      "description": "Bundles three external documentation MCP servers: GitMCP Docs, GitHub Docs and Cloudflare Docs.",
+      "version": "0.1.0",
+      "category": "integration"
+    }
+  ]
+}

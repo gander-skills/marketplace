@@ -23,13 +23,13 @@ Applies to everything committed or published: plugins, skills, examples, fixture
 
 ## Current state
 
-No marketplace manifest or plugins yet. Ask the author about undecided scope, layout and tooling instead of assuming them.
+The `gander-skills` marketplace (`.claude-plugin/marketplace.json`) lists the plugins in `plugins/<name>/`. Change plugins and skills through the `/marketplace` project skill, which keeps versions and `README.md` in step. Ask the author about undecided scope, layout and tooling instead of assuming them.
 
 OpenSpec (`spec-driven` schema) lives in `openspec/`. It is local only and gitignored: never commit it.
 
 ## Commands
 
-There is no build, lint or test setup. Once `.claude-plugin/marketplace.json` exists, validate with:
+There is no build, lint or test setup. Validate with:
 
 ```sh
 claude plugin validate .

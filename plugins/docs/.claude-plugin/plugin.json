@@ -1,0 +1,23 @@
+{
+  "name": "docs",
+  "version": "0.1.0",
+  "description": "Bundles three external documentation MCP servers: GitMCP Docs, GitHub Docs and Cloudflare Docs.",
+  "author": {
+    "name": "Adam Gąsowski",
+    "email": "gander-skills@gander.tools"
+  },
+  "mcpServers": {
+    "gitmcp-docs": {
+      "type": "http",
+      "url": "https://gitmcp.io/docs"
+    },
+    "github-docs": {
+      "type": "http",
+      "url": "https://gitmcp.io/github/docs"
+    },
+    "cloudflare-docs": {
+      "type": "http",
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    }
+  }
+}

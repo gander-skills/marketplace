@@ -1,0 +1,9 @@
+{
+  "name": "loop",
+  "version": "0.1.0",
+  "description": "Detect-and-fix loops that run without waiting until a clean round: loop:audit (whole repo, via ponytail-audit) and loop:review (the current change, via ponytail-review). Requires the ponytail plugin.",
+  "author": {
+    "name": "Adam Gąsowski",
+    "email": "gander-skills@gander.tools"
+  }
+}
