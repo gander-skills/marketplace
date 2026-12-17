@@ -1,6 +1,6 @@
 ---
-name: marketplace
-description: Creates or modifies a plugin or skill in this marketplace repository and keeps versions and README in step. Use when the user says "/marketplace", "add a plugin", "add a skill", "dodaj plugin", "dodaj skill", or asks to change anything under plugins/.
+name: self
+description: Creates or modifies a plugin or skill in this marketplace repository and keeps versions and README in step. Use when the user says "/self", "add a plugin", "add a skill", "dodaj plugin", "dodaj skill", or asks to change anything under plugins/.
 ---
 
 Own two things: routing the authoring to an existing skill, and the version and
