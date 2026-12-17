@@ -23,7 +23,7 @@ Applies to everything committed or published: plugins, skills, examples, fixture
 
 ## Current state
 
-The `gander-skills` marketplace (`.claude-plugin/marketplace.json`) lists the plugins in `plugins/<name>/`. Change plugins and skills through the `/marketplace` project skill, which keeps versions and `README.md` in step. Ask the author about undecided scope, layout and tooling instead of assuming them.
+The `gander-skills` marketplace (`.claude-plugin/marketplace.json`) lists the plugins in `plugins/<name>/`. When changing a plugin, keep its version, the marketplace entry and `README.md` in step. Ask the author about undecided scope, layout and tooling instead of assuming them.
 
 OpenSpec (`spec-driven` schema) lives in `openspec/`. It is local only and gitignored: never commit it.
 
